@@ -2,9 +2,9 @@
   "file": {
     "header": 2857740885,
     "version": 96,
-    "filesize": 5530,
-    "checksum": 4172493223,
-    "updated_at": 1797222989
+    "filesize": 5576,
+    "checksum": 3406041673,
+    "updated_at": 1797234167
   },
   "character": {
     "name": "Neckryerson",
@@ -25,17 +25,17 @@
       "energy": 25
     },
     "gold": {
-      "character": 50000,
+      "character": 25000,
       "stash": 0,
-      "total": 50000
+      "total": 25000
     },
     "points": {
       "stat": 56,
       "skill": 0
     },
-    "life": 724,
-    "mana": 319,
-    "stamina": 509,
+    "life": 828,
+    "mana": 284,
+    "stamina": 513,
     "experience": 784923021,
     "level": 81,
     "skills": [
@@ -2786,727 +2786,6 @@
       "is_runeword": false,
       "format_version": 105,
       "base": {
-        "id": "cm1",
-        "category": "misc",
-        "codes": {
-          "normal": "cm1",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Small Charm",
-        "stackable": false,
-        "type": "Small Charm",
-        "type_code": "scha",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 1221401313412,
-      "item_level": 64,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            5
-          ],
-          "label": "5% Faster Hit Recovery",
-          "priority": 139
-        }
-      ],
-      "name": "Small Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 4,
-        "row": 5
-      },
-      "category": "misc",
-      "base_code": "cm1",
-      "requirements": {
-        "level": 29,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "5% Faster Hit Recovery"
-      ],
-      "hash": "e6cb7be9210d6dca7459404e0c5644fe2055d37d"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 61489142116,
-      "item_level": 28,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 0,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            8
-          ],
-          "label": "8% Faster Hit Recovery",
-          "priority": 139
-        },
-        {
-          "name": "tohit",
-          "values": [
-            12
-          ],
-          "label": "+12 to Attack Rating",
-          "priority": 115,
-          "min": 6,
-          "max": 12
-        }
-      ],
-      "name": "Bronze Large Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 4,
-        "row": 6
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "8% Faster Hit Recovery",
-        "+12 to Attack Rating"
-      ],
-      "hash": "5eadeb6c211f6316e6fe773fe740db9b726a1ddf"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 15111015144,
-      "item_level": 38,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            8
-          ],
-          "label": "8% Faster Hit Recovery",
-          "priority": 139
-        }
-      ],
-      "name": "Large Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 5,
-        "row": 6
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "8% Faster Hit Recovery"
-      ],
-      "hash": "e259e7bf6880c083cebae98b02b0658ff11a8576"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 11774130013,
-      "item_level": 64,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            8
-          ],
-          "label": "8% Faster Hit Recovery",
-          "priority": 139
-        }
-      ],
-      "name": "Large Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 6,
-        "row": 6
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "8% Faster Hit Recovery"
-      ],
-      "hash": "4f1e5068279ffadbbd6b5c1619c58abdff991659"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 83141141203,
-      "item_level": 64,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            3
-          ],
-          "label": "3% to Poison Skill Damage",
-          "priority": 88
-        }
-      ],
-      "name": "Infectious Large Charm",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 5,
-        "row": 4
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 42,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "3% to Poison Skill Damage"
-      ],
-      "hash": "362287a690157ade11e5aa7ba601c7a5ce8512d0"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 6140318155,
-      "item_level": 56,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            2
-          ],
-          "label": "2% to Poison Skill Damage",
-          "priority": 88,
-          "min": 2,
-          "max": 3
-        },
-        {
-          "name": "maxhp",
-          "values": [
-            18
-          ],
-          "label": "+18 to Life",
-          "priority": 59,
-          "min": 16,
-          "max": 20
-        }
-      ],
-      "name": "Malicious Large Charm of Substinence",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 6,
-        "row": 4
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 28,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "2% to Poison Skill Damage",
-        "+18 to Life"
-      ],
-      "hash": "60c7f96d86bb28ae426b849b8a0818e16e85a3a7"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 60101210133,
-      "item_level": 64,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 0,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            3
-          ],
-          "label": "3% to Poison Skill Damage",
-          "priority": 88
-        }
-      ],
-      "name": "Infectious Large Charm",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 7,
-        "row": 4
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 42,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "3% to Poison Skill Damage"
-      ],
-      "hash": "469b083488f3be862206a18300b070ed73192317"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 315811127015,
-      "item_level": 85,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            2
-          ],
-          "label": "2% to Poison Skill Damage",
-          "priority": 88
-        },
-        {
-          "name": "dexterity",
-          "values": [
-            2
-          ],
-          "label": "+2 to Dexterity",
-          "priority": 65,
-          "min": 2,
-          "max": 3
-        }
-      ],
-      "name": "Morbid Large Charm of Dexterity",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 7,
-        "row": 6
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "2% to Poison Skill Damage",
-        "+2 to Dexterity"
-      ],
-      "hash": "2deadd54e7f4ab21faea6920ce0b2dbe52fdaff6"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 151312108939,
-      "item_level": 28,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            2
-          ],
-          "label": "2% to Poison Skill Damage",
-          "priority": 88
-        },
-        {
-          "name": "strength",
-          "values": [
-            4
-          ],
-          "label": "+4 to Strength",
-          "priority": 67,
-          "min": 4,
-          "max": 5
-        }
-      ],
-      "name": "Morbid Large Charm of Strength",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 8,
-        "row": 4
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "2% to Poison Skill Damage",
-        "+4 to Strength"
-      ],
-      "hash": "4f1ec8a595574698da6a0e7fde09a6920ddb0b61"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
         "id": "cm2",
         "category": "misc",
         "codes": {
@@ -3580,649 +2859,6 @@
         "+4 to Dexterity"
       ],
       "hash": "31085f9833ae25c837ffb61bc41b656e8f86d0fb"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm1",
-        "category": "misc",
-        "codes": {
-          "normal": "cm1",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Small Charm",
-        "stackable": false,
-        "type": "Small Charm",
-        "type_code": "scha",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 11015180115,
-      "item_level": 85,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 1,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            5
-          ],
-          "label": "5% Faster Hit Recovery",
-          "priority": 139
-        }
-      ],
-      "name": "Small Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 9,
-        "row": 4
-      },
-      "category": "misc",
-      "base_code": "cm1",
-      "requirements": {
-        "level": 29,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "5% Faster Hit Recovery"
-      ],
-      "hash": "7a3045f6ce462fa46125f247cdc9cde19ec2a1dd"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm1",
-        "category": "misc",
-        "codes": {
-          "normal": "cm1",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Small Charm",
-        "stackable": false,
-        "type": "Small Charm",
-        "type_code": "scha",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 453101541010,
-      "item_level": 80,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "maxhp",
-          "values": [
-            20
-          ],
-          "label": "+20 to Life",
-          "priority": 59,
-          "min": 16,
-          "max": 20
-        }
-      ],
-      "name": "Small Charm of Vita",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 9,
-        "row": 5
-      },
-      "category": "misc",
-      "base_code": "cm1",
-      "requirements": {
-        "level": 39,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "+20 to Life"
-      ],
-      "hash": "82cb3997106ecaf2c9d4eb5be87ed1590a9088c6"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "cm2",
-        "category": "misc",
-        "codes": {
-          "normal": "cm2",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Large Charm",
-        "stackable": false,
-        "type": "Medium Charm",
-        "type_code": "mcha",
-        "size": {
-          "height": 2,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 10111128121,
-      "item_level": 81,
-      "quality": {
-        "id": 4,
-        "name": "Magic"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            8
-          ],
-          "label": "8% Faster Hit Recovery",
-          "priority": 139
-        }
-      ],
-      "name": "Large Charm of Balance",
-      "location": {
-        "storage_id": 1,
-        "equipment_id": 0,
-        "zone_id": 0,
-        "zone": "Stored",
-        "storage": "Inventory"
-      },
-      "position": {
-        "column": 9,
-        "row": 6
-      },
-      "category": "misc",
-      "base_code": "cm2",
-      "requirements": {
-        "level": 14,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "8% Faster Hit Recovery"
-      ],
-      "hash": "97cb3022455dd6eb8d81c86b93c59224e40a6c84"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": true,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "ci0",
-        "category": "armor",
-        "codes": {
-          "normal": "ci0",
-          "exceptional": "ci1",
-          "elite": ""
-        },
-        "name": "Circlet",
-        "stackable": false,
-        "type": "Circlet",
-        "type_code": "circ",
-        "size": {
-          "height": 2,
-          "width": 2
-        },
-        "requirements": {
-          "level": 16
-        }
-      },
-      "socketed_count": 2,
-      "id": 14813111110,
-      "item_level": 84,
-      "quality": {
-        "id": 6,
-        "name": "Rare"
-      },
-      "graphic_id": false,
-      "class_specifics": false,
-      "defense": {
-        "base": 21,
-        "total": 21
-      },
-      "durability": {
-        "maximum": 35,
-        "current": 35
-      },
-      "socket_count": 2,
-      "modifiers": [
-        {
-          "name": "item_addclassskills",
-          "values": [
-            2,
-            1
-          ],
-          "label": "+1 to Necromancer Skills",
-          "priority": 157
-        },
-        {
-          "name": "item_fasterattackrate",
-          "values": [
-            15
-          ],
-          "label": "15% Increased Attack Speed",
-          "priority": 145
-        },
-        {
-          "name": "item_fastergethitrate",
-          "values": [
-            24
-          ],
-          "label": "24% Faster Hit Recovery",
-          "priority": 139
-        },
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            3
-          ],
-          "label": "3% to Poison Skill Damage",
-          "priority": 88
-        },
-        {
-          "name": "all_resist",
-          "values": [
-            29
-          ],
-          "label": "All Resistances +29%",
-          "priority": 36,
-          "min": 21,
-          "max": 30
-        },
-        {
-          "name": "normal_damage_reduction",
-          "values": [
-            4
-          ],
-          "label": "Physical Damage Taken Reduced by 4",
-          "priority": 22,
-          "min": 4,
-          "max": 7
-        }
-      ],
-      "socketed": [
-        {
-          "is_identified": true,
-          "is_socketed": false,
-          "is_new": false,
-          "is_ear": false,
-          "is_starter": false,
-          "is_simple": false,
-          "is_ethereal": false,
-          "is_personalized": false,
-          "is_runeword": false,
-          "format_version": 105,
-          "base": {
-            "id": "jew",
-            "category": "misc",
-            "codes": {
-              "normal": "jew",
-              "exceptional": "",
-              "elite": ""
-            },
-            "name": "Jewel",
-            "stackable": false,
-            "type": "Jewel",
-            "type_code": "jewl",
-            "size": {
-              "height": 1,
-              "width": 1
-            },
-            "requirements": {}
-          },
-          "socketed_count": 0,
-          "id": 113152114411,
-          "item_level": 69,
-          "quality": {
-            "id": 4,
-            "name": "Magic"
-          },
-          "graphic_id": 3,
-          "class_specifics": false,
-          "socket_count": 0,
-          "modifiers": [
-            {
-              "name": "item_fasterattackrate",
-              "values": [
-                15
-              ],
-              "label": "15% Increased Attack Speed",
-              "priority": 145
-            }
-          ],
-          "name": "Jewel of Fervor",
-          "location": {
-            "storage_id": 0,
-            "equipment_id": 0,
-            "zone_id": 6,
-            "zone": "Socketed",
-            "storage": "Unknown"
-          },
-          "position": {
-            "column": 0,
-            "row": 0
-          },
-          "category": "misc",
-          "base_code": "jew",
-          "requirements": {
-            "level": 31,
-            "strength": 0,
-            "dexterity": 0
-          },
-          "corrupted": false,
-          "desecrated": false,
-          "properties": [
-            null
-          ],
-          "hash": "77ad8710934c7723bb0db44851f23187fba194f1"
-        },
-        {
-          "is_identified": true,
-          "is_socketed": false,
-          "is_new": false,
-          "is_ear": false,
-          "is_starter": false,
-          "is_simple": false,
-          "is_ethereal": false,
-          "is_personalized": false,
-          "is_runeword": false,
-          "format_version": 105,
-          "base": {
-            "id": "jew",
-            "category": "misc",
-            "codes": {
-              "normal": "jew",
-              "exceptional": "",
-              "elite": ""
-            },
-            "name": "Jewel",
-            "stackable": false,
-            "type": "Jewel",
-            "type_code": "jewl",
-            "size": {
-              "height": 1,
-              "width": 1
-            },
-            "requirements": {}
-          },
-          "socketed_count": 0,
-          "id": 1310930244,
-          "item_level": 80,
-          "quality": {
-            "id": 4,
-            "name": "Magic"
-          },
-          "graphic_id": 5,
-          "class_specifics": false,
-          "socket_count": 0,
-          "modifiers": [
-            {
-              "name": "passive_pois_mastery",
-              "values": [
-                3
-              ],
-              "label": "3% to Poison Skill Damage",
-              "priority": 88
-            }
-          ],
-          "name": "Infectious Jewel of Health",
-          "location": {
-            "storage_id": 0,
-            "equipment_id": 0,
-            "zone_id": 6,
-            "zone": "Socketed",
-            "storage": "Unknown"
-          },
-          "position": {
-            "column": 1,
-            "row": 0
-          },
-          "category": "misc",
-          "base_code": "jew",
-          "requirements": {
-            "level": 42,
-            "strength": 0,
-            "dexterity": 0
-          },
-          "corrupted": false,
-          "desecrated": false,
-          "properties": [
-            null
-          ],
-          "hash": "4b83ec8ed9a82da1aa3291f6cc71367f90bb14c6"
-        }
-      ],
-      "location": {
-        "storage_id": 0,
-        "equipment_id": 1,
-        "zone_id": 1,
-        "zone": "Equipped",
-        "storage": "Unknown",
-        "equipment": "Helm"
-      },
-      "position": {
-        "column": 1,
-        "row": 0
-      },
-      "category": "armor",
-      "base_code": "ci0",
-      "name": "Circlet",
-      "requirements": {
-        "level": 42,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "+1 to Necromancer Skills",
-        "15% Increased Attack Speed",
-        "24% Faster Hit Recovery",
-        "3% to Poison Skill Damage",
-        "All Resistances +29%",
-        "Physical Damage Taken Reduced by 4"
-      ],
-      "hash": "dd83b38ce42b5aa6d5ebf3e5832cfb3105d9312e"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "amu",
-        "category": "misc",
-        "codes": {
-          "normal": "amu",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Amulet",
-        "stackable": false,
-        "type": "Amulet",
-        "type_code": "amul",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 304326714,
-      "item_level": 91,
-      "quality": {
-        "id": 8,
-        "name": "Crafted"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "item_addclassskills",
-          "values": [
-            2,
-            2
-          ],
-          "label": "+2 to Necromancer Skills",
-          "priority": 157
-        },
-        {
-          "name": "item_fastercastrate",
-          "values": [
-            9
-          ],
-          "label": "9% Faster Cast Rate",
-          "priority": 142
-        },
-        {
-          "name": "maxmana",
-          "values": [
-            43
-          ],
-          "label": "+43 to Mana",
-          "priority": 55,
-          "min": 21,
-          "max": 30
-        },
-        {
-          "name": "manarecoverybonus",
-          "values": [
-            6
-          ],
-          "label": "Regenerate Mana 6%",
-          "priority": 52
-        },
-        {
-          "name": "all_resist",
-          "values": [
-            14
-          ],
-          "label": "All Resistances +14%",
-          "priority": 36,
-          "min": 12,
-          "max": 15
-        },
-        {
-          "name": "item_magicbonus",
-          "values": [
-            18
-          ],
-          "label": "18% Better Chance of Getting Magic Items",
-          "priority": 8,
-          "min": 16,
-          "max": 25
-        }
-      ],
-      "location": {
-        "storage_id": 0,
-        "equipment_id": 2,
-        "zone_id": 1,
-        "zone": "Equipped",
-        "storage": "Unknown",
-        "equipment": "Amulet"
-      },
-      "position": {
-        "column": 2,
-        "row": 0
-      },
-      "category": "misc",
-      "base_code": "amu",
-      "name": "Amulet",
-      "requirements": {
-        "level": 67,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": false,
-      "desecrated": false,
-      "properties": [
-        "+2 to Necromancer Skills",
-        "9% Faster Cast Rate",
-        "+43 to Mana",
-        "Regenerate Mana 6%",
-        "All Resistances +14%",
-        "18% Better Chance of Getting Magic Items"
-      ],
-      "hash": "f88580e63c338f544c7692407a2cf4a9b8564efc"
     },
     {
       "is_identified": true,
@@ -4368,473 +3004,6 @@
         "Requirements -40%"
       ],
       "hash": "aabdbcd6c9793f7b172165d3363172012a0d7d7d"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "rin",
-        "category": "misc",
-        "codes": {
-          "normal": "rin",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Ring",
-        "stackable": false,
-        "type": "Ring",
-        "type_code": "ring",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 11812132801,
-      "item_level": 51,
-      "quality": {
-        "id": 6,
-        "name": "Rare"
-      },
-      "graphic_id": 4,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "corrupted",
-          "values": [
-            0,
-            46
-          ],
-          "label": "Corrupted",
-          "priority": 246
-        },
-        {
-          "name": "min_damage",
-          "values": [
-            4
-          ],
-          "label": "+4 to Minimum Damage",
-          "priority": 127
-        },
-        {
-          "name": "maxhp",
-          "values": [
-            11
-          ],
-          "label": "+11 to Life",
-          "priority": 59,
-          "min": 11,
-          "max": 20
-        },
-        {
-          "name": "coldresist",
-          "values": [
-            22
-          ],
-          "label": "Cold Resist 22%",
-          "priority": 40,
-          "min": 21,
-          "max": 30
-        },
-        {
-          "name": "fireresist",
-          "values": [
-            22
-          ],
-          "label": "Fire Resist 22%",
-          "priority": 36,
-          "min": 21,
-          "max": 30
-        },
-        {
-          "name": "normal_damage_reduction",
-          "corrupted": true,
-          "values": [
-            5
-          ],
-          "label": "Physical Damage Taken Reduced by 5",
-          "priority": 22
-        },
-        {
-          "name": "item_goldbonus",
-          "values": [
-            37
-          ],
-          "label": "37% Extra Gold from Monsters",
-          "priority": 10,
-          "min": 25,
-          "max": 40
-        },
-        {
-          "name": "item_magicbonus",
-          "values": [
-            12
-          ],
-          "label": "12% Better Chance of Getting Magic Items",
-          "priority": 8,
-          "min": 11,
-          "max": 15
-        }
-      ],
-      "location": {
-        "storage_id": 0,
-        "equipment_id": 6,
-        "zone_id": 1,
-        "zone": "Equipped",
-        "storage": "Unknown",
-        "equipment": "Right Ring"
-      },
-      "position": {
-        "column": 6,
-        "row": 0
-      },
-      "category": "misc",
-      "base_code": "rin",
-      "name": "Ring",
-      "requirements": {
-        "level": 29,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": true,
-      "corruptions": [
-        "normal_damage_reduction"
-      ],
-      "desecrated": false,
-      "properties": [
-        "Corrupted",
-        "+4 to Minimum Damage",
-        "+11 to Life",
-        "Cold Resist 22%",
-        "Fire Resist 22%",
-        "Physical Damage Taken Reduced by 5",
-        "37% Extra Gold from Monsters",
-        "12% Better Chance of Getting Magic Items"
-      ],
-      "hash": "8b85c65527dfedf88ea147db694d09535de8ea9c"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "rin",
-        "category": "misc",
-        "codes": {
-          "normal": "rin",
-          "exceptional": "",
-          "elite": ""
-        },
-        "name": "Ring",
-        "stackable": false,
-        "type": "Ring",
-        "type_code": "ring",
-        "size": {
-          "height": 1,
-          "width": 1
-        },
-        "requirements": {}
-      },
-      "socketed_count": 0,
-      "id": 44125851513,
-      "item_level": 71,
-      "quality": {
-        "id": 6,
-        "name": "Rare"
-      },
-      "graphic_id": 2,
-      "class_specifics": false,
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "corrupted",
-          "values": [
-            0,
-            7
-          ],
-          "label": "Corrupted",
-          "priority": 246
-        },
-        {
-          "name": "dexterity",
-          "values": [
-            9
-          ],
-          "label": "+9 to Dexterity",
-          "priority": 65,
-          "min": 6,
-          "max": 9
-        },
-        {
-          "name": "coldresist",
-          "values": [
-            10
-          ],
-          "label": "Cold Resist 10%",
-          "priority": 40
-        },
-        {
-          "name": "lightresist",
-          "values": [
-            35
-          ],
-          "label": "Lightning Resist 35%",
-          "priority": 38,
-          "min": 21,
-          "max": 30
-        },
-        {
-          "name": "fireresist",
-          "values": [
-            22
-          ],
-          "label": "Fire Resist 22%",
-          "priority": 36,
-          "min": 11,
-          "max": 20
-        },
-        {
-          "name": "poisonresist",
-          "values": [
-            10
-          ],
-          "label": "Poison Resist 10%",
-          "priority": 34
-        },
-        {
-          "name": "magic_damage_reduction",
-          "values": [
-            4
-          ],
-          "label": "Magic Damage Taken Reduced by 4",
-          "priority": 21,
-          "min": 3,
-          "max": 6
-        },
-        {
-          "name": "item_magicbonus",
-          "corrupted": true,
-          "values": [
-            17
-          ],
-          "label": "17% Better Chance of Getting Magic Items",
-          "priority": 8
-        }
-      ],
-      "location": {
-        "storage_id": 0,
-        "equipment_id": 7,
-        "zone_id": 1,
-        "zone": "Equipped",
-        "storage": "Unknown",
-        "equipment": "Left Ring"
-      },
-      "position": {
-        "column": 7,
-        "row": 0
-      },
-      "category": "misc",
-      "base_code": "rin",
-      "name": "Ring",
-      "requirements": {
-        "level": 48,
-        "strength": 0,
-        "dexterity": 0
-      },
-      "corrupted": true,
-      "corruptions": [
-        "item_magicbonus"
-      ],
-      "desecrated": false,
-      "properties": [
-        "Corrupted",
-        "+9 to Dexterity",
-        "Cold Resist 10%",
-        "Lightning Resist 35%",
-        "Fire Resist 22%",
-        "Poison Resist 10%",
-        "Magic Damage Taken Reduced by 4",
-        "17% Better Chance of Getting Magic Items"
-      ],
-      "hash": "739cc26b08d8f71f0d3f4a34430224a1f832414a"
-    },
-    {
-      "is_identified": true,
-      "is_socketed": false,
-      "is_new": false,
-      "is_ear": false,
-      "is_starter": false,
-      "is_simple": false,
-      "is_ethereal": false,
-      "is_personalized": false,
-      "is_runeword": false,
-      "format_version": 105,
-      "base": {
-        "id": "zvb",
-        "category": "armor",
-        "codes": {
-          "normal": "vbl",
-          "exceptional": "zvb",
-          "elite": "uvc"
-        },
-        "name": "Sharkskin Belt",
-        "stackable": false,
-        "type": "Belt",
-        "type_code": "belt",
-        "size": {
-          "height": 1,
-          "width": 2
-        },
-        "requirements": {
-          "level": 25,
-          "strength": 20
-        }
-      },
-      "socketed_count": 0,
-      "id": 1560413237,
-      "item_level": 26,
-      "quality": {
-        "id": 7,
-        "name": "Unique"
-      },
-      "graphic_id": false,
-      "class_specifics": false,
-      "defense": {
-        "base": 34,
-        "total": 54
-      },
-      "durability": {
-        "maximum": 14,
-        "current": 14
-      },
-      "socket_count": 0,
-      "modifiers": [
-        {
-          "name": "corrupted",
-          "values": [
-            0,
-            44
-          ],
-          "label": "Corrupted",
-          "priority": 246
-        },
-        {
-          "name": "item_fastermovevelocity",
-          "corrupted": true,
-          "values": [
-            10
-          ],
-          "label": "10% Faster Run/Walk",
-          "priority": 148
-        },
-        {
-          "name": "passive_pois_mastery",
-          "values": [
-            5
-          ],
-          "label": "5% to Poison Skill Damage",
-          "priority": 88,
-          "min": 4,
-          "max": 6
-        },
-        {
-          "name": "item_armor_percent",
-          "values": [
-            30
-          ],
-          "label": "30% Enhanced Defense",
-          "priority": 74,
-          "min": 20,
-          "max": 30
-        },
-        {
-          "name": "armorclass",
-          "values": [
-            10
-          ],
-          "label": "+10 Defense",
-          "priority": 71
-        },
-        {
-          "name": "hpregen",
-          "values": [
-            8
-          ],
-          "label": "Replenish Life +8",
-          "priority": 56,
-          "min": 5,
-          "max": 15
-        },
-        {
-          "name": "poisonresist",
-          "values": [
-            25
-          ],
-          "label": "Poison Resist 25%",
-          "priority": 34
-        },
-        {
-          "name": "item_poisonlengthresist",
-          "values": [
-            50
-          ],
-          "label": "Poison Length Reduced by 50%",
-          "priority": 18
-        }
-      ],
-      "name": "Snakecord",
-      "location": {
-        "storage_id": 0,
-        "equipment_id": 8,
-        "zone_id": 1,
-        "zone": "Equipped",
-        "storage": "Unknown",
-        "equipment": "Belt"
-      },
-      "position": {
-        "column": 8,
-        "row": 0
-      },
-      "category": "armor",
-      "base_code": "zvb",
-      "requirements": {
-        "level": 25,
-        "strength": 20,
-        "dexterity": 0
-      },
-      "corrupted": true,
-      "corruptions": [
-        "item_fastermovevelocity"
-      ],
-      "desecrated": false,
-      "properties": [
-        "Corrupted",
-        "10% Faster Run/Walk",
-        "5% to Poison Skill Damage",
-        "30% Enhanced Defense",
-        "+10 Defense",
-        "Replenish Life +8",
-        "Poison Resist 25%",
-        "Poison Length Reduced by 50%"
-      ],
-      "hash": "7db23dc66e72ddf22ac49109fa9d5333565dffa9"
     },
     {
       "is_identified": true,
@@ -5434,6 +3603,1691 @@
     },
     {
       "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 83141141203,
+      "item_level": 64,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "passive_pois_mastery",
+          "values": [
+            3
+          ],
+          "label": "3% to Poison Skill Damage",
+          "priority": 88
+        }
+      ],
+      "name": "Infectious Large Charm",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 9,
+        "row": 4
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 42,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "3% to Poison Skill Damage"
+      ],
+      "hash": "362287a690157ade11e5aa7ba601c7a5ce8512d0"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm1",
+        "category": "misc",
+        "codes": {
+          "normal": "cm1",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Small Charm",
+        "stackable": false,
+        "type": "Small Charm",
+        "type_code": "scha",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 11015180115,
+      "item_level": 85,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            5
+          ],
+          "label": "5% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Small Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 5,
+        "row": 5
+      },
+      "category": "misc",
+      "base_code": "cm1",
+      "requirements": {
+        "level": 29,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "5% Faster Hit Recovery"
+      ],
+      "hash": "7a3045f6ce462fa46125f247cdc9cde19ec2a1dd"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm1",
+        "category": "misc",
+        "codes": {
+          "normal": "cm1",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Small Charm",
+        "stackable": false,
+        "type": "Small Charm",
+        "type_code": "scha",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 1221401313412,
+      "item_level": 64,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 2,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            5
+          ],
+          "label": "5% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Small Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 5,
+        "row": 6
+      },
+      "category": "misc",
+      "base_code": "cm1",
+      "requirements": {
+        "level": 29,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "5% Faster Hit Recovery"
+      ],
+      "hash": "e6cb7be9210d6dca7459404e0c5644fe2055d37d"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "rin",
+        "category": "misc",
+        "codes": {
+          "normal": "rin",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Ring",
+        "stackable": false,
+        "type": "Ring",
+        "type_code": "ring",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 1114414215120,
+      "item_level": 92,
+      "quality": {
+        "id": 6,
+        "name": "Rare"
+      },
+      "graphic_id": 4,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "corrupted",
+          "values": [
+            0,
+            61
+          ],
+          "label": "Corrupted",
+          "priority": 246
+        },
+        {
+          "name": "strength",
+          "values": [
+            15
+          ],
+          "label": "+15 to Strength",
+          "priority": 67,
+          "min": 10,
+          "max": 15
+        },
+        {
+          "name": "dexterity",
+          "values": [
+            14
+          ],
+          "label": "+14 to Dexterity",
+          "priority": 65,
+          "min": 10,
+          "max": 15
+        },
+        {
+          "name": "maxhp",
+          "corrupted": true,
+          "values": [
+            69
+          ],
+          "label": "+69 to Life",
+          "priority": 59,
+          "min": 31,
+          "max": 40
+        },
+        {
+          "name": "coldresist",
+          "values": [
+            12
+          ],
+          "label": "Cold Resist 12%",
+          "priority": 40
+        },
+        {
+          "name": "lightresist",
+          "values": [
+            12
+          ],
+          "label": "Lightning Resist 12%",
+          "priority": 38
+        },
+        {
+          "name": "fireresist",
+          "values": [
+            12
+          ],
+          "label": "Fire Resist 12%",
+          "priority": 36
+        },
+        {
+          "name": "poisonresist",
+          "values": [
+            35
+          ],
+          "label": "Poison Resist 35%",
+          "priority": 34,
+          "min": 21,
+          "max": 30
+        },
+        {
+          "name": "item_manaafterkill",
+          "values": [
+            2
+          ],
+          "label": "+2 to Mana after each Kill",
+          "priority": 16,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "location": {
+        "storage_id": 0,
+        "equipment_id": 7,
+        "zone_id": 1,
+        "zone": "Equipped",
+        "storage": "Unknown",
+        "equipment": "Left Ring"
+      },
+      "position": {
+        "column": 7,
+        "row": 0
+      },
+      "category": "misc",
+      "base_code": "rin",
+      "name": "Ring",
+      "requirements": {
+        "level": 60,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": true,
+      "corruptions": [
+        "maxhp"
+      ],
+      "desecrated": false,
+      "properties": [
+        "Corrupted",
+        "+15 to Strength",
+        "+14 to Dexterity",
+        "+69 to Life",
+        "Cold Resist 12%",
+        "Lightning Resist 12%",
+        "Fire Resist 12%",
+        "Poison Resist 35%",
+        "+2 to Mana after each Kill"
+      ],
+      "hash": "cf81fbd74ca12c29b855577cab83a57bf289610a"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "rin",
+        "category": "misc",
+        "codes": {
+          "normal": "rin",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Ring",
+        "stackable": false,
+        "type": "Ring",
+        "type_code": "ring",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 44125851513,
+      "item_level": 71,
+      "quality": {
+        "id": 6,
+        "name": "Rare"
+      },
+      "graphic_id": 2,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "corrupted",
+          "values": [
+            0,
+            7
+          ],
+          "label": "Corrupted",
+          "priority": 246
+        },
+        {
+          "name": "dexterity",
+          "values": [
+            9
+          ],
+          "label": "+9 to Dexterity",
+          "priority": 65,
+          "min": 6,
+          "max": 9
+        },
+        {
+          "name": "coldresist",
+          "values": [
+            10
+          ],
+          "label": "Cold Resist 10%",
+          "priority": 40
+        },
+        {
+          "name": "lightresist",
+          "values": [
+            35
+          ],
+          "label": "Lightning Resist 35%",
+          "priority": 38,
+          "min": 21,
+          "max": 30
+        },
+        {
+          "name": "fireresist",
+          "values": [
+            22
+          ],
+          "label": "Fire Resist 22%",
+          "priority": 36,
+          "min": 11,
+          "max": 20
+        },
+        {
+          "name": "poisonresist",
+          "values": [
+            10
+          ],
+          "label": "Poison Resist 10%",
+          "priority": 34
+        },
+        {
+          "name": "magic_damage_reduction",
+          "values": [
+            4
+          ],
+          "label": "Magic Damage Taken Reduced by 4",
+          "priority": 21,
+          "min": 3,
+          "max": 6
+        },
+        {
+          "name": "item_magicbonus",
+          "corrupted": true,
+          "values": [
+            17
+          ],
+          "label": "17% Better Chance of Getting Magic Items",
+          "priority": 8
+        }
+      ],
+      "location": {
+        "storage_id": 0,
+        "equipment_id": 6,
+        "zone_id": 1,
+        "zone": "Equipped",
+        "storage": "Unknown",
+        "equipment": "Right Ring"
+      },
+      "position": {
+        "column": 6,
+        "row": 0
+      },
+      "category": "misc",
+      "base_code": "rin",
+      "name": "Ring",
+      "requirements": {
+        "level": 48,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": true,
+      "corruptions": [
+        "item_magicbonus"
+      ],
+      "desecrated": false,
+      "properties": [
+        "Corrupted",
+        "+9 to Dexterity",
+        "Cold Resist 10%",
+        "Lightning Resist 35%",
+        "Fire Resist 22%",
+        "Poison Resist 10%",
+        "Magic Damage Taken Reduced by 4",
+        "17% Better Chance of Getting Magic Items"
+      ],
+      "hash": "739cc26b08d8f71f0d3f4a34430224a1f832414a"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "amu",
+        "category": "misc",
+        "codes": {
+          "normal": "amu",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Amulet",
+        "stackable": false,
+        "type": "Amulet",
+        "type_code": "amul",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 413155110138,
+      "item_level": 88,
+      "quality": {
+        "id": 7,
+        "name": "Unique"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_allskills",
+          "values": [
+            2
+          ],
+          "label": "+2 to All Skills",
+          "priority": 158
+        },
+        {
+          "name": "all_attributes",
+          "values": [
+            4
+          ],
+          "label": "+4 to All Attributes",
+          "priority": 67
+        },
+        {
+          "name": "all_resist",
+          "values": [
+            28
+          ],
+          "label": "All Resistances +28%",
+          "priority": 36,
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "name": "Mara's Kaleidoscope",
+      "location": {
+        "storage_id": 0,
+        "equipment_id": 2,
+        "zone_id": 1,
+        "zone": "Equipped",
+        "storage": "Unknown",
+        "equipment": "Amulet"
+      },
+      "position": {
+        "column": 2,
+        "row": 0
+      },
+      "category": "misc",
+      "base_code": "amu",
+      "requirements": {
+        "level": 67,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "+2 to All Skills",
+        "+4 to All Attributes",
+        "All Resistances +28%"
+      ],
+      "hash": "2eb380b2476262459342b58ad86ebf1be58801fc"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 60101210133,
+      "item_level": 64,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 0,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "passive_pois_mastery",
+          "values": [
+            3
+          ],
+          "label": "3% to Poison Skill Damage",
+          "priority": 88
+        }
+      ],
+      "name": "Infectious Large Charm",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 9,
+        "row": 6
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 42,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "3% to Poison Skill Damage"
+      ],
+      "hash": "469b083488f3be862206a18300b070ed73192317"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 6140318155,
+      "item_level": 56,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "passive_pois_mastery",
+          "values": [
+            2
+          ],
+          "label": "2% to Poison Skill Damage",
+          "priority": 88,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "name": "maxhp",
+          "values": [
+            18
+          ],
+          "label": "+18 to Life",
+          "priority": 59,
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "name": "Malicious Large Charm of Substinence",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 8,
+        "row": 4
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 28,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "2% to Poison Skill Damage",
+        "+18 to Life"
+      ],
+      "hash": "60c7f96d86bb28ae426b849b8a0818e16e85a3a7"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 151312108939,
+      "item_level": 28,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "passive_pois_mastery",
+          "values": [
+            2
+          ],
+          "label": "2% to Poison Skill Damage",
+          "priority": 88
+        },
+        {
+          "name": "strength",
+          "values": [
+            4
+          ],
+          "label": "+4 to Strength",
+          "priority": 67,
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "name": "Morbid Large Charm of Strength",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 7,
+        "row": 4
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 14,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "2% to Poison Skill Damage",
+        "+4 to Strength"
+      ],
+      "hash": "4f1ec8a595574698da6a0e7fde09a6920ddb0b61"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 11774130013,
+      "item_level": 64,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 2,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            8
+          ],
+          "label": "8% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Large Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 7,
+        "row": 6
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 14,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "8% Faster Hit Recovery"
+      ],
+      "hash": "4f1e5068279ffadbbd6b5c1619c58abdff991659"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 4110041111,
+      "item_level": 85,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 0,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            8
+          ],
+          "label": "8% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Large Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 1,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory",
+        "equipment": "Helm"
+      },
+      "position": {
+        "column": 6,
+        "row": 6
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 14,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "8% Faster Hit Recovery"
+      ],
+      "hash": "579c52e3c5be3cd34b2e811840baff45d693be11"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm1",
+        "category": "misc",
+        "codes": {
+          "normal": "cm1",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Small Charm",
+        "stackable": false,
+        "type": "Small Charm",
+        "type_code": "scha",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 15116126147,
+      "item_level": 80,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 2,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            5
+          ],
+          "label": "5% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Small Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 1,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory",
+        "equipment": "Helm"
+      },
+      "position": {
+        "column": 5,
+        "row": 7
+      },
+      "category": "misc",
+      "base_code": "cm1",
+      "requirements": {
+        "level": 29,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "5% Faster Hit Recovery"
+      ],
+      "hash": "10e12af073316fe9da1c6f43e6c52fcc9fc7a681"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm3",
+        "category": "misc",
+        "codes": {
+          "normal": "cm3",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Grand Charm",
+        "stackable": false,
+        "type": "Large Charm",
+        "type_code": "lcha",
+        "size": {
+          "height": 3,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 114855426,
+      "item_level": 90,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 0,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            12
+          ],
+          "label": "12% Faster Hit Recovery",
+          "priority": 139
+        },
+        {
+          "name": "max_damage",
+          "values": [
+            9
+          ],
+          "label": "+9 to Maximum Damage",
+          "priority": 126,
+          "min": 7,
+          "max": 10
+        },
+        {
+          "name": "tohit",
+          "values": [
+            75
+          ],
+          "label": "+75 to Attack Rating",
+          "priority": 115,
+          "min": 49,
+          "max": 76
+        }
+      ],
+      "name": "Sharp Grand Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 1,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory",
+        "equipment": "Helm"
+      },
+      "position": {
+        "column": 4,
+        "row": 5
+      },
+      "category": "misc",
+      "base_code": "cm3",
+      "requirements": {
+        "level": 21,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "12% Faster Hit Recovery",
+        "+9 to Maximum Damage",
+        "+75 to Attack Rating"
+      ],
+      "hash": "2a21bc69b9cde13d12a9bd0eb5c65300536a8621"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "ci1",
+        "category": "armor",
+        "codes": {
+          "normal": "ci1",
+          "exceptional": "ci2",
+          "elite": "ci3"
+        },
+        "name": "Coronet",
+        "stackable": false,
+        "type": "Circlet",
+        "type_code": "circ",
+        "size": {
+          "height": 2,
+          "width": 2
+        },
+        "requirements": {
+          "level": 39
+        }
+      },
+      "socketed_count": 0,
+      "id": 91381252214,
+      "item_level": 87,
+      "quality": {
+        "id": 6,
+        "name": "Rare"
+      },
+      "graphic_id": false,
+      "class_specifics": false,
+      "defense": {
+        "base": 41,
+        "total": 72
+      },
+      "durability": {
+        "maximum": 30,
+        "current": 30
+      },
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "corrupted",
+          "values": [
+            0,
+            37
+          ],
+          "label": "Corrupted",
+          "priority": 246
+        },
+        {
+          "name": "item_addclassskills",
+          "values": [
+            2,
+            2
+          ],
+          "label": "+2 to Necromancer Skills",
+          "priority": 157
+        },
+        {
+          "name": "item_armor_percent",
+          "values": [
+            78
+          ],
+          "label": "78% Enhanced Defense",
+          "priority": 74,
+          "min": 66,
+          "max": 80
+        },
+        {
+          "name": "coldresist",
+          "corrupted": true,
+          "values": [
+            35
+          ],
+          "label": "Cold Resist 35%",
+          "priority": 40
+        },
+        {
+          "name": "fireresist",
+          "values": [
+            33
+          ],
+          "label": "Fire Resist 33%",
+          "priority": 36,
+          "min": 31,
+          "max": 40
+        },
+        {
+          "name": "magic_damage_reduction",
+          "values": [
+            4
+          ],
+          "label": "Magic Damage Taken Reduced by 4",
+          "priority": 21,
+          "min": 2,
+          "max": 4
+        },
+        {
+          "name": "item_poisonlengthresist",
+          "values": [
+            25
+          ],
+          "label": "Poison Length Reduced by 25%",
+          "priority": 18
+        },
+        {
+          "name": "item_replenish_durability",
+          "values": [
+            5
+          ],
+          "label": "Repairs 1 Durability in 0.05 Seconds",
+          "priority": 1
+        }
+      ],
+      "location": {
+        "storage_id": 0,
+        "equipment_id": 1,
+        "zone_id": 1,
+        "zone": "Equipped",
+        "storage": "Unknown",
+        "equipment": "Helm"
+      },
+      "position": {
+        "column": 1,
+        "row": 0
+      },
+      "category": "armor",
+      "base_code": "ci1",
+      "name": "Coronet",
+      "requirements": {
+        "level": 67,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": true,
+      "corruptions": [
+        "coldresist"
+      ],
+      "desecrated": false,
+      "properties": [
+        "Corrupted",
+        "+2 to Necromancer Skills",
+        "78% Enhanced Defense",
+        "Cold Resist 35%",
+        "Fire Resist 33%",
+        "Magic Damage Taken Reduced by 4",
+        "Poison Length Reduced by 25%",
+        "Repairs 1 Durability in 0.05 Seconds"
+      ],
+      "hash": "1cef4f28756033a7ec44c48fc29722ace672045d"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm2",
+        "category": "misc",
+        "codes": {
+          "normal": "cm2",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Large Charm",
+        "stackable": false,
+        "type": "Medium Charm",
+        "type_code": "mcha",
+        "size": {
+          "height": 2,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 15111015144,
+      "item_level": 38,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 1,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            8
+          ],
+          "label": "8% Faster Hit Recovery",
+          "priority": 139
+        }
+      ],
+      "name": "Large Charm of Balance",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 6,
+        "row": 4
+      },
+      "category": "misc",
+      "base_code": "cm2",
+      "requirements": {
+        "level": 14,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "8% Faster Hit Recovery"
+      ],
+      "hash": "e259e7bf6880c083cebae98b02b0658ff11a8576"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "cm1",
+        "category": "misc",
+        "codes": {
+          "normal": "cm1",
+          "exceptional": "",
+          "elite": ""
+        },
+        "name": "Small Charm",
+        "stackable": false,
+        "type": "Small Charm",
+        "type_code": "scha",
+        "size": {
+          "height": 1,
+          "width": 1
+        },
+        "requirements": {}
+      },
+      "socketed_count": 0,
+      "id": 12731186122,
+      "item_level": 59,
+      "quality": {
+        "id": 4,
+        "name": "Magic"
+      },
+      "graphic_id": 2,
+      "class_specifics": false,
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "lightresist",
+          "values": [
+            7
+          ],
+          "label": "Lightning Resist 7%",
+          "priority": 38,
+          "min": 6,
+          "max": 7
+        }
+      ],
+      "name": "Ocher Small Charm",
+      "location": {
+        "storage_id": 1,
+        "equipment_id": 0,
+        "zone_id": 0,
+        "zone": "Stored",
+        "storage": "Inventory"
+      },
+      "position": {
+        "column": 5,
+        "row": 4
+      },
+      "category": "misc",
+      "base_code": "cm1",
+      "requirements": {
+        "level": 10,
+        "strength": 0,
+        "dexterity": 0
+      },
+      "corrupted": false,
+      "desecrated": false,
+      "properties": [
+        "Lightning Resist 7%"
+      ],
+      "hash": "80581938cb26013d7fcfb64289b2d1e2825a9ee7"
+    },
+    {
+      "is_identified": true,
+      "is_socketed": false,
+      "is_new": false,
+      "is_ear": false,
+      "is_starter": false,
+      "is_simple": false,
+      "is_ethereal": false,
+      "is_personalized": false,
+      "is_runeword": false,
+      "format_version": 105,
+      "base": {
+        "id": "zmb",
+        "category": "armor",
+        "codes": {
+          "normal": "mbl",
+          "exceptional": "zmb",
+          "elite": "umc"
+        },
+        "name": "Mesh Belt",
+        "stackable": false,
+        "type": "Belt",
+        "type_code": "belt",
+        "size": {
+          "height": 1,
+          "width": 2
+        },
+        "requirements": {
+          "level": 25,
+          "strength": 58
+        }
+      },
+      "socketed_count": 0,
+      "id": 656513460,
+      "item_level": 89,
+      "quality": {
+        "id": 6,
+        "name": "Rare"
+      },
+      "graphic_id": false,
+      "class_specifics": false,
+      "defense": {
+        "base": 35,
+        "total": 35
+      },
+      "durability": {
+        "maximum": 16,
+        "current": 8
+      },
+      "socket_count": 0,
+      "modifiers": [
+        {
+          "name": "corrupted",
+          "values": [
+            0,
+            92
+          ],
+          "label": "Corrupted",
+          "priority": 246
+        },
+        {
+          "name": "item_fastergethitrate",
+          "values": [
+            17
+          ],
+          "label": "17% Faster Hit Recovery",
+          "priority": 139
+        },
+        {
+          "name": "strength",
+          "values": [
+            15
+          ],
+          "label": "+15 to Strength",
+          "priority": 67,
+          "min": 10,
+          "max": 15
+        },
+        {
+          "name": "maxhp",
+          "values": [
+            58
+          ],
+          "label": "+58 to Life",
+          "priority": 59,
+          "min": 41,
+          "max": 60
+        },
+        {
+          "name": "maxpoisonresist",
+          "values": [
+            2
+          ],
+          "label": "2% to Maximum Poison Resist",
+          "priority": 45,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "name": "fireresist",
+          "values": [
+            26
+          ],
+          "label": "Fire Resist 26%",
+          "priority": 36,
+          "min": 21,
+          "max": 30
+        },
+        {
+          "name": "poisonresist",
+          "values": [
+            23
+          ],
+          "label": "Poison Resist 23%",
+          "priority": 34,
+          "min": 21,
+          "max": 30
+        },
+        {
+          "name": "item_halffreezeduration",
+          "values": [
+            1
+          ],
+          "label": "Half Freeze Duration",
+          "priority": 19
+        }
+      ],
+      "location": {
+        "storage_id": 0,
+        "equipment_id": 8,
+        "zone_id": 1,
+        "zone": "Equipped",
+        "storage": "Unknown",
+        "equipment": "Belt"
+      },
+      "position": {
+        "column": 8,
+        "row": 0
+      },
+      "category": "armor",
+      "base_code": "zmb",
+      "name": "Mesh Belt",
+      "requirements": {
+        "level": 52,
+        "strength": 58,
+        "dexterity": 0
+      },
+      "corrupted": true,
+      "corruptions": false,
+      "desecrated": false,
+      "properties": [
+        "Corrupted",
+        "17% Faster Hit Recovery",
+        "+15 to Strength",
+        "+58 to Life",
+        "2% to Maximum Poison Resist",
+        "Fire Resist 26%",
+        "Poison Resist 23%",
+        "Half Freeze Duration"
+      ],
+      "hash": "f2be3a443dc0a7287afeae3e90fddadf82d4650e"
+    },
+    {
+      "is_identified": true,
       "is_socketed": true,
       "is_new": false,
       "is_ear": false,
@@ -6024,7 +5878,7 @@
   },
   "_obsidianLordsSync": {
     "character": "Neckryerson",
-    "syncedAt": "2026-12-14T04:36:35.335Z",
+    "syncedAt": "2026-12-14T07:43:28.451Z",
     "source": "https://api.projectdiablo2.com/game/character/Neckryerson"
   }
 }
